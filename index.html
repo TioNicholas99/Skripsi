@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PKN Summarizer</title>
+</head>
+<body>
+
+<h2>Upload Buku PKn (PDF)</h2>
+
+<form action="/process" method="post" enctype="multipart/form-data">
+    
+    <label>Upload File:</label><br>
+    <input type="file" name="file" required><br><br>
+
+    <label>Perintah (opsional):</label><br>
+    <input type="text" name="command" placeholder="contoh: rangkum bab 1"><br><br>
+
+    <label>Jumlah Kalimat:</label><br>
+    <input type="number" name="top_k" value="2"><br><br>
+
+    <button type="submit">Proses</button>
+</form>
+
+</body>
+</html>
